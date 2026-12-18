@@ -72,6 +72,10 @@ Yes, through a costly constitutional change that carries heavy penalties. See [S
 
 Yes: the Email Preferences page has a twice-daily **Briefing** and separate direct-message alerts, and the Settings menu switches between Light/Dark and English, Svenska and Français.
 
+### Can I connect an AI assistant to the game?
+
+Yes, if you are a supporter. An assistant such as Claude can read the game for you and answer questions about your parties, countries and laws. It is read-only, it sees only what you can see, and it cannot read your messages. Your connection URL is personal and works like a password, so if you have shared it or think it has leaked, generate a new one and the old one stops working at once.
+
 ## Still have questions?
 
 Join our **[Discord community](https://discord.gg/gKAvGTFKzB)** to ask experienced players.
