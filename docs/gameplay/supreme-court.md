@@ -36,6 +36,8 @@ Once a case is decided, any player can rate each justice's opinion **Good RP** o
 
 The bench is a small pool of hand-picked, high-trust roleplayers appointed by the game's administrators, one bench for the whole world. Justices are known only by seat number ("Justice #3") and the court never reveals who sits on it. They play their own parties as normal, and the conflict of interest is handled by one rule: a justice is **recused** from any case in a country where they own a live party. Their party may still plead, or even be the appellant; only the seat steps back.
 
+A justice can **resign** at any time. The seat is vacated immediately, votes already cast stand, and any vote still owed on a case in deliberation is never cast: the court carries on without it. Only an administrator can appoint you again.
+
 ### Party modifiers
 
 The ruling follows the appellant party onto the campaign trail for **2 months**: an upheld appeal earns **Defending the Constitution** (voters 3% more likely to back you), a denied one earns **Frivolous Lawsuits** (3% less likely). Both are modest. A case that ends without a ruling carries neither. All party modifiers are listed under [Campaigning](campaigning.md#party-modifiers).
