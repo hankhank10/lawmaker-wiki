@@ -15,7 +15,7 @@ Some countries are **private, invite-only** games run by [supporters](https://la
 
 You define the country's name, population, system type, legislatures, cabinet positions, constitutional offices and permanent [national moods](../gameplay/elections.md#national-moods), and optionally a flag. You also write a **rationale** (at least 100 characters) making the case for why it's worth adding, and add at least three [historical events](#historical-events) as an opening backstory.
 
-Proposals go through **staff moderation**: a moderator can accept it, reject it with a reason, or request changes (you'll get an email, fix the issue and resubmit). Accepted proposals go to **community upvoting**. Staff then launch the ones with strong support, sound mechanics, distinctive lore and an active proposer. When a country goes live it starts with a year-long **founding [Constitutional Convention](../gameplay/constitution.md#constitutional-conventions)**, so its first parties can reshape the constitution before it settles.
+Proposals go through **staff moderation**: a moderator can accept it, reject it with a reason, or request changes (you'll get an email, fix the issue and resubmit). A draft sent back for changes is **deleted if you don't resubmit within 30 days**. Accepted proposals go to **community upvoting**. Staff then launch the ones with strong support, sound mechanics, distinctive lore and an active proposer. When a country goes live it starts with a year-long **founding [Constitutional Convention](../gameplay/constitution.md#constitutional-conventions)**, so its first parties can reshape the constitution before it settles.
 
 ### What makes a good country proposal
 
