@@ -32,6 +32,13 @@ Report bugs and issues using the bug report button at the bottom right of the pa
 
 All discussions must be in English to allow for effective moderation.
 
+### Party Names and Content
+
+- **Party names must use the Latin alphabet.**
+- **All party content, including slogans and descriptions, must be in English.**
+
+Parties which don't meet these rules will be deleted without notice and their owners will receive a [yellow card](#yellow-cards).
+
 ## Account Policies
 
 ### Multiple Accounts
