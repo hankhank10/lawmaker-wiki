@@ -71,6 +71,8 @@ submit to the game may be used by Lawmaker without compensation.
 
 Moderators enforce these rules with **yellow cards**. If you receive one, the next page you load shows a notice you must acknowledge before you can keep playing. A third yellow card within 30 days results in permanent removal from the game.
 
+For a slogan or description that breaks the rules, the card may remove it. You must then submit a replacement before you can keep playing; it goes through the usual [approval](gameplay/parties.md#changing-your-name-slogan-or-description) before it appears.
+
 A moderator may also correct your party's name, slogan or description if it breaks the rules. You'll see the same kind of notice, with what changed and their reason. That is not a yellow card and does not count towards the three-card limit.
 
 ---
