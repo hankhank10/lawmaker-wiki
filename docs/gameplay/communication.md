@@ -2,6 +2,8 @@
 
 Lawmaker runs on coalitions, and coalitions run on talking to other parties. **Communication costs no Political Power**, so use it freely. For *how* to negotiate, see the [Strategy Guide](../strategy-guide.md).
 
+Everything you write, including private messages, must be **in character** and read as a political party would communicate. Poor roleplaying gets players sanctioned or removed; see [Stay In Character](../rules.md#stay-in-character).
+
 ## Direct messages
 
 **Direct messages** are private, persistent threads between parties. This is where deals get made: coalition offers, vote trades ("I'll back your healthcare bill if you back my education bill") and relationship-building. Specific, concrete asks land far better than vague ones.

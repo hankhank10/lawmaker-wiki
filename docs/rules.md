@@ -6,7 +6,11 @@ All players must agree to these rules before fully participating in Lawmaker. Th
 
 ### Stay In Character
 
-This is a role-playing game. You should remain **In Character (IC)** and avoid Out Of Character (OOC) behaviour within the game. OOC discussions are allowed in the Discord community.
+This is a role-playing game. **All communication within the game must be In Character (IC) and must reflect how a political party would communicate.** That covers everything you write, in private as well as in public: direct messages, group chats, the reasons you give for your votes, and the text of your proposals.
+
+Before you send something, ask whether a real political party would say it that way. Negotiating, criticising a rival's record and defending your own are all good roleplay. Out Of Character (OOC) chat, such as talking about your life outside the game or discussing it as a game, belongs in the [Discord community](https://discord.gg/gKAvGTFKzB).
+
+**Players who display poor roleplaying will be sanctioned or removed from the game.** See [Yellow Cards](#yellow-cards) for how moderators enforce the rules.
 
 ### Consistency with Your Party
 

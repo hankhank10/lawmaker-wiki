@@ -4,7 +4,7 @@ Lawmaker is a role-playing game which puts you in charge of a political party in
 
 You create a party with a clear ideology, vote on proposals to build a legislative record, compete in elections where voters judge that record, win seats, form governments, and propose laws of your own — then do it all again, cycle after cycle.
 
-The "role playing" part is important. While Lawmaker does provide some mechanics to make the game structured, the core quality of the game is determined based on how well parties roleplay.
+The "role playing" part is important. While Lawmaker does provide some mechanics to make the game structured, the core quality of the game is determined based on how well parties roleplay. Everything you write in the game must be [in character](rules.md#stay-in-character), as a political party would communicate.
 
 ## How voters decide
 
