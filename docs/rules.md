@@ -69,9 +69,9 @@ submit to the game may be used by Lawmaker without compensation.
 
 ### Yellow Cards
 
-Moderators enforce these rules with **yellow cards**. If you receive one, the next page you load shows a notice you must acknowledge before you can keep playing. A second yellow card within 30 days results in permanent removal from the game.
+Moderators enforce these rules with **yellow cards**. If you receive one, the next page you load shows a notice you must acknowledge before you can keep playing. A third yellow card within 30 days results in permanent removal from the game.
 
-A moderator may also correct your party's name, slogan or description if it breaks the rules. You'll see the same kind of notice, with what changed and their reason. That is not a yellow card and does not count towards the second-card rule.
+A moderator may also correct your party's name, slogan or description if it breaks the rules. You'll see the same kind of notice, with what changed and their reason. That is not a yellow card and does not count towards the three-card limit.
 
 ---
 
