@@ -45,6 +45,10 @@ Parties which don't meet these rules will be deleted without notice and their ow
 
 ## Account Policies
 
+### Minimum Age
+
+**You must be 18 or over to play Lawmaker.**
+
 ### Multiple Accounts
 
 Players may hold multiple accounts, each with a different email address, subject to the following rules:
