@@ -10,7 +10,7 @@ This is a role-playing game. **All communication within the game must be In Char
 
 Before you send something, ask whether a real political party would say it that way. Negotiating, criticising a rival's record and defending your own are all good roleplay. Out Of Character (OOC) chat, such as talking about your life outside the game or discussing it as a game, belongs in the [Discord community](https://discord.gg/gKAvGTFKzB).
 
-**Players who display poor roleplaying will be sanctioned or removed from the game.** See [Yellow Cards](#yellow-cards) for how moderators enforce the rules.
+See [Yellow Cards](#yellow-cards) for how moderators enforce the rules.
 
 ### Consistency with Your Party
 
@@ -22,7 +22,7 @@ Your behaviour should be consistent with the party you are playing. The policy p
 
 ### No Race or Religion Focus
 
-**This simulation does not simulate race or different religions.** No policies or parties should be focused on race or religion.
+**This game does not simulate race, ethnicity or specific different religions.** No policies or parties should be focused on race, ethnicity or specific religion.
 
 ### Be Respectful
 
@@ -39,15 +39,13 @@ All discussions must be in English to allow for effective moderation.
 ### Party Names and Content
 
 - **Party names must use the Latin alphabet.**
-- **All party content, including slogans and descriptions, must be in English.**
-
-Parties which don't meet these rules will be deleted without notice and their owners will receive a [yellow card](#yellow-cards).
+- **All other party content, including slogans and descriptions, must be in English.**
 
 ## Account Policies
 
 ### Minimum Age
 
-**You must be 18 or over to play Lawmaker.**
+While this game does not include adult content, **you must be 18 or over to play Lawmaker.**
 
 ### Multiple Accounts
 
@@ -63,9 +61,7 @@ Once the game exits alpha, this multi-account policy will be reviewed and update
 ### Legal Notice
 
 By continuing to play you agree to the [Legal Notice](https://alpha.lawmakergame.com/legal/). It
-explains the data Lawmaker collects to keep the game fair (including your IP address and a browser
-fingerprint used to detect multiple accounts in the same country) and confirms that anything you
-submit to the game may be used by Lawmaker without compensation.
+explains the data we collect to run the game and keep it fair.
 
 ### Yellow Cards
 
