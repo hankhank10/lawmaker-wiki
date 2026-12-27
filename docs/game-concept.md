@@ -6,6 +6,17 @@ You create a party with a clear ideology, vote on proposals to build a legislati
 
 The "role playing" part is important. While Lawmaker does provide some mechanics to make the game structured, the core quality of the game is determined based on how well parties roleplay. Everything you write in the game must be [in character](rules.md#stay-in-character), as a political party would communicate.
 
+### Rating roleplay
+
+You can mark any other player for **good RP** or **bad RP** from the page of their party, or of the throne if they are reigning. Good RP adds 1 to their **RP score** and bad RP takes 1 away. Judge how well they play their part, not whether you agree with their politics: a rival who opposes you convincingly is good RP.
+
+- You must give a reason, and a rating can't be changed once sent. You can rate the same player **once a day** (days reset at midnight UTC).
+- **Malicious reports can get you banned.** Rate honestly, never to settle a score or gang up on someone.
+- The score belongs to the player, not the party, so disbanding and starting again doesn't wipe it.
+- You can see your own score, but not who rated you or why. Other players can't see it; moderators can. Only the game's administrators see the ratings themselves.
+
+The score has no effect on votes, PP or elections. Ratings of [Supreme Court](gameplay/supreme-court.md) opinions are separate and don't count towards it.
+
 ## How voters decide
 
 This is what makes Lawmaker different from most political games: elections aren't random or formula-driven. Your country's population is modelled as a set of individual **electors**, each with their own job, background, priorities, and positions on the political issues.
