@@ -51,7 +51,7 @@ Every elector sits in an income band and reacts to what a budget does to **their
 
 ### Spending limits
 
-A proposed budget can't put more than **25% of GDP** into any one spending area, or more than **150% of GDP** into spending altogether. The limits move with GDP, so if your economy shrinks, your next budget may have to cut a line you could afford before. A budget already in force stays as it is.
+A proposed budget can't put more than **40% of GDP** into any one spending area, or more than **150% of GDP** into spending altogether. The limits move with GDP, so if your economy shrinks, your next budget may have to cut a line you could afford before. A budget already in force stays as it is.
 
 ### Spending maps onto the issues voters care about
 
