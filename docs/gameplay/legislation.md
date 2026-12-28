@@ -26,7 +26,7 @@ Each law governs one policy area (for example, *Minimum Wage Policy*) and has se
     - **Basic minimum wage**: a minimum living standard *(current)*
     - **High living wage**: a comfortable standard for all workers
 
-There are 148 laws across 20 policy areas. The Laws page and the International Laws Explorer in the game show each law's current setting and options, so check the status quo before proposing a change. A country in an [international treaty](treaties.md#locked-laws) may have some laws **locked**: you can't propose moving them to options the treaty forbids.
+There are 148 laws across 20 policy areas. The Laws page shows each law's current setting and options, and Compare Laws shows where other countries stand, so check the status quo before proposing a change. A country in an [international treaty](treaties.md#locked-laws) may have some laws **locked**: you can't propose moving them to options the treaty forbids.
 
 ## Proposing a law
 
