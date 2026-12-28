@@ -49,6 +49,10 @@ Laws matter more, but budgets are the decisive second factor, and recent votes w
 
 Every elector sits in an income band and reacts to what a budget does to **their own band's** income tax: cut it and they warm to you, raise it and they cool. **Wealthier voters react far more strongly** to their own rate, while lower-income voters care more about the services tax funds. A budget that slashes elite taxes delights a few rich voters and barely registers with everyone else. Each band's rate can be set from 0% to a hard cap of **90%**.
 
+### Spending limits
+
+A proposed budget can't put more than **25% of GDP** into any one spending area, or more than **150% of GDP** into spending altogether. The limits move with GDP, so if your economy shrinks, your next budget may have to cut a line you could afford before. A budget already in force stays as it is.
+
 ### Spending maps onto the issues voters care about
 
 Each spending area speaks to issues voters already hold opinions on:
