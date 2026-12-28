@@ -43,6 +43,10 @@ Two less common shapes: a **minority government** (under 50% of seats, surviving
 
 A single position can fall vacant on its own: the [Supreme Court](supreme-court.md) removes a minister, the governing party is banned or disbanded, or the Crown fills posts one at a time. The country then has an **incomplete cabinet** rather than a collapsed government. The remaining ministers stay in office with their constitutional powers (and can still be targeted by executive actions); only the empty positions are vacant, until a new formation vote fills them.
 
+## The public record
+
+Every cabinet stays on the country's public record: who led it, which parties sat in it, how long it lasted, and which ministers left early and why. Leaving your party or disbanding it doesn't rewrite the entry, so check a partner's record before you offer them posts, and expect rivals to quote yours.
+
 ## Next steps
 
 - [Elections & Voters](elections.md): win the seats that make a government possible.
