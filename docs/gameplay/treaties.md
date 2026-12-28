@@ -1,6 +1,6 @@
 # International Treaties
 
-A **treaty** is an agreement between *countries*, not between parties. A country founds a treaty from a fixed list of **treaty articles**, other countries join, and for as long as a country is a member it is bound: its parties can no longer propose moving a **locked law** to an option the treaty forbids, and the country **embargoes** any country the treaty names, which costs part of its GDP.
+A **treaty** is an agreement between *countries*, not between parties. A country founds a treaty from a fixed list of **treaty articles**, other countries join, and for as long as a country is a member it is bound: its parties can no longer propose moving a **locked law** to an option the treaty forbids, and the country **embargoes** any country the treaty names, which costs part of its GDP. A [debt relief treaty](#debt-relief) works differently: its members send their Foreign Aid to a country the treaty names.
 
 Treaties are free to found, join and leave: there is **no Political Power cost and no cooldown**. The price is the promise itself.
 
@@ -19,7 +19,7 @@ Every treaty is either **open** or **closed**, chosen when it is founded and **f
 
 | Kind | How a country joins |
 | --- | --- |
-| **Open** | Any eligible country whose laws satisfy every treaty article joins on its own, straight away. |
+| **Open** | Any eligible country that meets every treaty article joins on its own, straight away. |
 | **Closed** | Only by **accepting an invitation** from the treaty's founder. |
 
 Draft countries and countries paused by the game's administrators cannot take part; private countries can.
@@ -38,7 +38,7 @@ A treaty can have an optional SVG **logo**, set when it is founded and changeabl
 
 ## Treaty articles
 
-There are two kinds: the law lock and the embargo. A treaty can mix them freely, up to 20 in total.
+There are three kinds: the law lock, the embargo and debt relief. Law locks and embargoes can be mixed freely, up to 20 in total. A debt relief article must be a treaty's only article.
 
 ### Locked laws
 
@@ -68,9 +68,25 @@ The formula, a worked example and the knock-on effects are in [Economy: Embargoe
     - **Leaving is free and instant.** A member's economy recovers immediately, so the treaty only holds while its members judge the cost worth paying.
     - **Overlaps add nothing.** If two of your treaties embargo the same country, it is counted once.
 
+### Debt relief
+
+A **debt relief** treaty names one **recipient** country that its members help financially. Any country with a working economy can be named, in debt or not. The recipient is never a member and doesn't have to agree.
+
+On the 1st of each game month, every member sends the recipient **one twelfth of its annual Foreign Aid budget**. The money pays down the recipient's debt, and anything beyond that becomes a reserve. It arrives before the monthly [IMF](economy.md#imf-intervention) check, so it can keep the recipient out of a programme or get it out sooner.
+
+- **Joining costs nothing extra.** You pay for your Foreign Aid budget either way; the treaty decides where it goes.
+- **To give more, pass a budget with more Foreign Aid.** There is no separate pledge, so signing the treaty and funding it can fall to different parties. Cut the budget and the contribution falls with it. With no Foreign Aid budget you can still be a member, but you send nothing.
+- **The IMF matches contributions**, dollar for dollar, while the recipient is under its programme with debt above **100% of GDP**. It never pays more than it takes to bring debt down to 100%, counting members' money first, so matching stops there even though the programme carries on. Members' own contributions aren't limited.
+- **A country can be in only one debt relief treaty**, and cannot found or join one while under an IMF programme. A member that enters a programme is **removed**, and must join again itself after it ends.
+
+Several treaties can help the same country, and the IMF matches them all within the same limit. A treaty carries on after the recipient recovers, until it is dissolved, its last member leaves or the recipient is removed from the game. Being helped doesn't relax the [IMF's budget rules](economy.md#imf-intervention).
+
+!!! example "Example"
+    Members with Foreign Aid budgets of $12bn and $24bn a year send $3bn a month between them. If the recipient is under an IMF programme with debt of 180% of GDP, the IMF adds $3bn, so it receives $6bn. Once its debt is down to 100%, it receives $3bn.
+
 ## Compliance
 
-A country **complies** with a treaty when its laws sit inside the allowed options of every law lock and it is not the target of any of the treaty's embargoes. Compliance is checked whenever a country wants to found, join or accept, and the treaty page shows a checklist of what you would have to change.
+A country **complies** with a treaty when its laws sit inside the allowed options of every law lock and it is not the target of any of the treaty's embargoes. [Debt relief](#debt-relief) treaties have their own conditions instead. Compliance is checked whenever a country wants to found, join or accept, and the treaty page shows a checklist of what you would have to change.
 
 ### Open bills block joining
 
@@ -82,27 +98,27 @@ That means any party can delay its country's accession by opening a breaching bi
 
 On an **open** treaty the holder simply joins if the country complies. On a **closed** one, the treaty's founder sends an **invitation** and the holder accepts it. Either way your country is bound the moment it becomes a member.
 
-The founder can invite any eligible non-member, on open or closed treaties, and can withdraw the invitation at any time. **Compliance isn't required to be invited**, and the invitee can see which laws it would have to change first. An invitation **expires after 90 game days**, or sooner if the treaty is dissolved. The invited country can accept (only while it complies; a refused accept leaves the invitation pending so you can fix your laws and come back) or decline, optionally with a reason the inviter sees.
+The founder can invite any eligible non-member, on open or closed treaties, and can withdraw the invitation at any time. **Compliance isn't required to be invited**, and the invitee can see which laws it would have to change first. An invitation **expires after 90 game days**, or sooner if the treaty is dissolved. The invited country can accept (only while it complies; a refused accept leaves the invitation pending so you can fix the problem and come back) or decline, optionally with a reason the inviter sees.
 
 ## Leaving
 
-The treaty power holder can **leave any treaty at any time**, with no cost, cooldown or approval. Every locked law is free again immediately and any embargo stops costing you at once. Leaving is no way round the rules: to rejoin, your laws must satisfy the treaty again.
+The treaty power holder can **leave any treaty at any time**, with no cost, cooldown or approval. Every locked law is free again immediately and any embargo stops costing you at once. Leaving is no way round the rules: to rejoin, you must meet the treaty's terms again.
 
 ## Founder and dissolution
 
 The **founder** is the member that sends invitations and alone can dissolve the treaty. If it leaves or is removed, the **longest-standing member** takes over.
 
-A treaty ends when **the founder dissolves it** (every member leaves at once, every lock and embargo ends and pending invitations are withdrawn) or when **the last member leaves**. Dissolved treaties stay on record, and the name becomes free for a new one.
+A treaty ends when **the founder dissolves it** (every member leaves at once, every lock and embargo ends and pending invitations are withdrawn) or when **the last member leaves**. A debt relief treaty also ends if its recipient is removed from the game. Dissolved treaties stay on record, and the name becomes free for a new one.
 
 ## Treaty chat
 
-Every treaty has its own [group chat](communication.md#group-chats) for **the treaty power holder of each member country**, the party that decides that country's treaty business, so members can negotiate amendments, invitations and breaches without leaving the game. Other parties in a member country are not in it and are never notified by it. If you want a say in what your country does in a treaty, talk to your holder or bargain for the power itself. A monarch who holds the power reads the chat as the Crown.
+Every treaty has its own [group chat](communication.md#group-chats) for **the treaty power holder of each member country**, the party that decides that country's treaty business, so members can negotiate amendments, invitations and breaches without leaving the game. In a [debt relief](#debt-relief) treaty the recipient's holder has a seat too, to ask for more and argue with members who think of leaving, but it cannot change the treaty, invite or remove anyone. Other parties in a member country are not in it and are never notified by it. If you want a say in what your country does in a treaty, talk to your holder or bargain for the power itself. A monarch who holds the power reads the chat as the Crown.
 
 The seat follows the office. When the power changes hands, the new holder gets the chat and the old one loses it, and a country whose treaty office is vacant has nobody in the chat until it is filled. A new holder, like a newly joined country, can't read earlier messages. When a country leaves, or the treaty is dissolved, it loses access, and messages sent in a dissolved treaty's chat can no longer be opened.
 
 ## Breach
 
-Members must always comply, and the machinery guarantees it: an ordinary bill cannot move a locked law. The one route around that is a [Supreme Court](supreme-court.md) ruling. If the court orders a law changed to an option a treaty forbids, the country is **removed from that treaty immediately**, with no grace period. It can rejoin as soon as its laws comply again.
+Members must always comply, and the machinery guarantees it: an ordinary bill cannot move a locked law. The one route around that is a [Supreme Court](supreme-court.md) ruling. If the court orders a law changed to an option a treaty forbids, the country is **removed from that treaty immediately**, with no grace period. It can rejoin as soon as its laws comply again. The other automatic removal is from a [debt relief](#debt-relief) treaty, when a member enters an IMF programme.
 
 ## Tips
 

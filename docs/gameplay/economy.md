@@ -186,7 +186,7 @@ A country that lets debt run away eventually loses control of its own books. The
 - **Budget policy is locked** (see below).
 - **The responsible parties are branded** (see below).
 
-**The one upside: cheap debt.** Under the programme your debt costs a fixed **5%** a year, the lowest rate in the game, instead of up to 18%. Together with the austerity surplus, that is what climbs you out of the hole.
+**The one upside: cheap debt.** Under the programme your debt costs a fixed **5%** a year, the lowest rate in the game, instead of up to 18%. Together with the austerity surplus, that is what climbs you out of the hole. Other countries can help through a [debt relief treaty](treaties.md#debt-relief), and the IMF matches what they send while your debt is above 100% of GDP.
 
 **Living under the programme.** You can still propose budgets, but they must run **no deficit** and keep **every tax band at 40% or more**. A proposal that breaks either rule is rejected. You can shift priorities and ease taxes slightly, but not undo the discipline.
 

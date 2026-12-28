@@ -18,7 +18,7 @@ Beyond DMs there are group chats:
 | **Government Chat** | Parties currently in government |
 | **Opposition Chat** | Parties not in government |
 | **Bloc Chat** | Members of an [international bloc](#international-blocs) |
-| **Treaty Chat** | The [treaty power](treaties.md#who-decides-the-treaty-power) holder of every country in an [international treaty](treaties.md#treaty-chat) |
+| **Treaty Chat** | The [treaty power](treaties.md#who-decides-the-treaty-power) holder of every country in an [international treaty](treaties.md#treaty-chat), and of the country a [debt relief](treaties.md#debt-relief) treaty helps |
 | **Custom Group Chats** | Any group of players you create |
 
 Government, opposition, bloc and treaty chats update automatically as governments form and fall, as blocs change, as countries join or leave treaties and as the treaty power changes hands. You'll also get messages from the game's bots (**LawBot**, **NewsBot**, **GameMaster**, **EconBot**) announcing laws, news, administration and economic updates.
