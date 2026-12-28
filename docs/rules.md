@@ -10,7 +10,7 @@ This is a role-playing game. **All communication within the game must be In Char
 
 Before you send something, ask whether a real political party would say it that way. Negotiating, criticising a rival's record and defending your own are all good roleplay. Out Of Character (OOC) chat, such as talking about your life outside the game or discussing it as a game, belongs in the [Discord community](https://discord.gg/gKAvGTFKzB).
 
-**Players who display poor roleplaying will be sanctioned or removed from the game.** See [Yellow Cards](#yellow-cards) for how moderators enforce the rules.
+Poor roleplaying can be sanctioned. See [Yellow Cards](#yellow-cards) for how moderators enforce the rules.
 
 ### Consistency with Your Party
 
@@ -18,11 +18,11 @@ Your behaviour should be consistent with the party you are playing. The policy p
 
 ### No Real-World References
 
-**Do not use real party names, countries, people, or events.** This is a fictional simulation designed to let players explore political strategies without real-world constraints or bias.
+Do not use real party names, countries, people, or events. This is a fictional simulation designed to let players explore political strategies without real-world constraints or bias.
 
 ### No Race or Religion Focus
 
-**This simulation does not simulate race or different religions.** No policies or parties should be focused on race or religion.
+This game does not simulate race, ethnicity or specific religions. No policies or parties should be focused on race, ethnicity or a specific religion.
 
 ### Be Respectful
 
@@ -38,8 +38,8 @@ All discussions must be in English to allow for effective moderation.
 
 ### Party Names and Content
 
-- **Party names must use the Latin alphabet.**
-- **All party content, including slogans and descriptions, must be in English.**
+- Party names must use the Latin alphabet.
+- All other party content, including slogans and descriptions, must be in English.
 
 Parties which don't meet these rules will be deleted without notice and their owners will receive a [yellow card](#yellow-cards).
 
@@ -47,7 +47,7 @@ Parties which don't meet these rules will be deleted without notice and their ow
 
 ### Minimum Age
 
-**You must be 18 or over to play Lawmaker.**
+This game does not include adult content, and you must be 18 or over to play.
 
 ### Multiple Accounts
 
@@ -63,9 +63,7 @@ Once the game exits alpha, this multi-account policy will be reviewed and update
 ### Legal Notice
 
 By continuing to play you agree to the [Legal Notice](https://alpha.lawmakergame.com/legal/). It
-explains the data Lawmaker collects to keep the game fair (including your IP address and a browser
-fingerprint used to detect multiple accounts in the same country) and confirms that anything you
-submit to the game may be used by Lawmaker without compensation.
+explains the data Lawmaker collects to run the game and keep it fair.
 
 ### Yellow Cards
 
