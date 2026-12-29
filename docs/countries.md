@@ -22,6 +22,10 @@ Every country uses the same [political issues](laws-and-policies.md#political-is
 
 More countries exist, and new ones are added by players. The country list in the game is always the up-to-date picture.
 
+## International rankings
+
+Countries are also compared in **International Rankings**: league tables that rank every country on one measure, such as military spending or healthcare access. Rankings update as countries change their budgets and laws, so they show where your country stands, and which laws or spending choices would move it.
+
 ## Choosing a country
 
 If you're new, **Avalon** is the safest start: it's the most active and established. Otherwise look for a country with an engaged community *and* a gap in its political spectrum you could fill. Check who's already playing, recent elections and the current laws, then build a party that occupies space no one else does. A unique, well-placed party is far more impactful than a copy of an existing one.
