@@ -73,6 +73,10 @@ For a slogan or description that breaks the rules, the card may remove it. You m
 
 A moderator may also correct your party's name, slogan or description if it breaks the rules. You'll see the same kind of notice, with what changed and their reason. That is not a yellow card and does not count towards the three-card limit.
 
+### Commendations
+
+Moderators also notice good roleplay. If one thanks you with a **commendation**, you'll see their message the next time you load a page. It has no consequences and nothing to agree to; it's just a thank you.
+
 ---
 
 By playing Lawmaker, you agree to follow these rules and policies. Violations may result in warnings, temporary suspension, or permanent removal from the game.
