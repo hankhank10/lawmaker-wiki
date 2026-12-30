@@ -67,7 +67,7 @@ explains the data Lawmaker collects to run the game and keep it fair.
 
 ### Yellow Cards
 
-Moderators enforce these rules with **yellow cards**. If you receive one, the next page you load shows a notice, and you must confirm again that you have read and agree to the rules before you can keep playing. A third yellow card within 30 days results in permanent removal from the game.
+Moderators enforce these rules with **yellow cards**, which the game shows you as a *warning*. If you receive one, the next page you load shows a notice, and you must confirm again that you have read and agree to the rules before you can keep playing. A third warning within 30 days means you lose your party and cannot play.
 
 For a slogan or description that breaks the rules, the card may remove it. You must then submit a replacement before you can keep playing; it goes through the usual [approval](gameplay/parties.md#changing-your-name-slogan-or-description) before it appears.
 
