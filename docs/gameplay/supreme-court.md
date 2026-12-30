@@ -28,13 +28,15 @@ Any live party in a country with a court may file an appeal for **60 PP**. Only 
 
 **Deliberation (30 days).** The justices each vote to **uphold** or **deny**, with a written rationale. Votes are **secret until the ruling**, even from the other justices, and cannot be changed once cast. If every eligible justice votes before the 30 days are up, the court rules early.
 
-**Decided.** Every vote and rationale is published at once, along with the tally. The appeal is **upheld if strictly more than half of the votes cast** are to uphold. Recusals and absences don't count in that total, and **a tie is a denial**: the court presumes what it is asked to strike down is lawful until a majority says otherwise. An upheld remedy is applied automatically and immediately. If it moves a law to an option that an [international treaty](treaties.md#breach) the country belongs to forbids, the country is removed from that treaty on the spot.
+**Decided.** Every vote and rationale is published at once, along with the tally. The appeal is **upheld if strictly more than half of the votes cast** are to uphold. Recusals and absences don't count in that total, and the court presumes what it is asked to strike down is lawful until a majority says otherwise. An upheld remedy is applied automatically and immediately. If it moves a law to an option that an [international treaty](treaties.md#breach) the country belongs to forbids, the country is removed from that treaty on the spot.
 
 Once a case is decided, any player can rate each justice's opinion **Good RP** or **Bad RP**, judging how well it is argued rather than whether you agree with the ruling. Ratings are private.
 
+**A tied court.** If the justices are evenly divided, the court does not rule at once. The case moves to a casting vote: the first justice who has not yet voted to do so decides it, and the ruling is published straight away. A case can never end in a tie. If no justice steps in, the casting vote passes to another seat. This can add a few days before the ruling, and until it comes the country cannot bring another case.
+
 ### The bench
 
-The bench is a small pool of hand-picked, high-trust roleplayers appointed by the game's administrators, one bench for the whole world. Justices are known only by seat number ("Justice #3") and the court never reveals who sits on it. They play their own parties as normal, and the conflict of interest is handled by one rule: a justice is **recused** from any case in a country where they own a live party. Their party may still plead, or even be the appellant; only the seat steps back.
+The bench is a small group of justices appointed by the game's administrators, one bench for the whole world. Justices are known only by seat number ("Justice #3") and the court never reveals who sits on it. They play their own parties as normal, and the conflict of interest is handled by one rule: a justice is **recused** from any case in a country where they own a live party. Their party may still plead, or even be the appellant; only the seat steps back.
 
 A justice can **resign** at any time. The seat is vacated immediately, votes already cast stand, and any vote still owed on a case in deliberation is never cast: the court carries on without it. Only an administrator can appoint you again.
 
