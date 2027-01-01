@@ -23,7 +23,7 @@ During a [Suffrage Crisis](elections.md#suffrage-crisis) or [Constitutional Cris
 
 Unrest drifts towards a level set by how unhappy your voters are. Climbing from nothing to Protests takes about **72 game days**. Falling back takes about **twice as long**, so damage is quicker to do than to undo.
 
-**Unhappy voters** are the main cause. They compare the tax on their own income band, and the spending on the issues they care about, with similar countries (see [satisfaction](elections.md#elector-satisfaction)). If every voter is unhappy, unrest heads for 50. If every voter is furious, it heads for 100. Contented voters don't cancel out angry ones, and people without a vote count too (see [Voting bans](#voting-bans)).
+**Unhappy voters** are the main cause. They compare the tax on their own income band, and the spending on the issues they care about, with similar countries (see [satisfaction](elections.md#elector-satisfaction)). If every voter is unhappy, unrest heads for 50. If every voter is furious, it heads for 100. Only spending *below* the peer average counts as a grievance: voters who dislike high spending can still vote against you, but it doesn't add to unrest. Contented voters don't cancel out angry ones, and people without a vote count too (see [Voting bans](#voting-bans)).
 
 Three things push it higher:
 
