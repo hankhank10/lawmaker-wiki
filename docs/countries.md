@@ -26,6 +26,8 @@ More countries exist, and new ones are added by players. The country list in the
 
 Countries are also compared in **International Rankings**: league tables that rank every country on one measure, such as military spending or healthcare access. Rankings update as countries change their budgets and laws, so they show where your country stands, and which laws or spending choices would move it.
 
+You can also design your own ranking, or propose changes to an existing one, in the ranking designer, and share it as a draft for others to open and build on. Every draft must explain why you chose its figures and weights, and is credited to your party. Drafts are public as soon as you share them, and are checked for acceptable content first. A shared draft is only a proposal: it appears in the game only if the admins add it.
+
 ## Choosing a country
 
 If you're new, **Avalon** is the safest start: it's the most active and established. Otherwise look for a country with an engaged community *and* a gap in its political spectrum you could fill. Check who's already playing, recent elections and the current laws, then build a party that occupies space no one else does. A unique, well-placed party is far more impactful than a copy of an existing one.
