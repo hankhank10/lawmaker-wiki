@@ -7,7 +7,7 @@ This page is for players who want to start a country, run a private one, or add 
 Some countries are **private, invite-only** games run by [supporters](https://lawmakergame.com/support/) for a closed community. They show a padlock, and joining needs an **invite code** (a share link, or a code you enter) from the country owner. Creating a private country is a supporter-only feature.
 
 - **Going public is one-way.** The owner can open the country to everyone with "Make public". That removes the padlock and the invite code, and it can't be undone, because parties that join while it's public can't be removed. Everything else carries on unchanged.
-- **Empty private countries are deleted.** With no parties at all, the owner gets a warning email after **3 real days**, and the country is deleted after **7**. Founding a party there resets the clock. Public countries are never deleted this way.
+- **Empty private countries are deleted.** With no parties at all, the owner gets a warning email after **72 game days**, and the country is deleted after **168**. Founding a party there resets the clock. Public countries are never deleted this way.
 
 ## Proposing a new country
 

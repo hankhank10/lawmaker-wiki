@@ -4,15 +4,14 @@ Every number in one place. The detailed guides explain *why* each of these matte
 
 ## Game time
 
-- **1 real-world hour = 1 game day.**
-- 1 real day ≈ 24 game days; a typical election cycle plays out over a few real-world weeks.
+Everything below is in game time: game days, months and years. See [how fast it passes](index.md).
 
 ## Political Power (PP)
 
 PP is the action currency. You earn it over time and spend it on major moves.
 
 - **Starting amount:** 100 PP
-- **Generation:** +1 PP per game day (per real hour)
+- **Generation:** +1 PP per game day
 - **Cap:** 120 PP (generation beyond the cap is wasted)
 
 Generation is multiplied by the power you hold (modifiers compound):
@@ -43,6 +42,7 @@ Generation is multiplied by the power you hold (modifiers compound):
 | [File a Supreme Court appeal](gameplay/supreme-court.md#bringing-a-case) | 60 PP (refunded if no justice can sit, or an impeached office changes party) |
 | [Executive action](gameplay/executive-actions.md): ban a party, order an arrest | 40 PP each; free for a monarch |
 | [Executive action](gameplay/executive-actions.md): lift a ban, issue a pardon | 15 PP each; free for a monarch |
+| [Police tool](gameplay/unrest.md#police-tools): arrest agitators / clear the streets / emergency curfew | 15 / 30 / 50 PP; not available to a monarch |
 | [Found an international bloc](gameplay/communication.md#international-blocs) | 50 PP |
 | [Apply to a bloc](gameplay/communication.md#international-blocs) | 20 PP (refunded if the bloc's leaders deny it) |
 | [Commit to a Major Project](gameplay/major-projects.md) | 50 PP (never refunded) |
@@ -81,8 +81,8 @@ In **bicameral** countries a proposal must clear its threshold in all required c
 | Inactivity warning email | after 3 days |
 | Auto-disband for inactivity | after 5 days (only if the country is ≥70% full) |
 | Early election held after a successful call | 10 game days later |
-| [Run-off](gameplay/elections.md#run-offs) after an elected-office first round | 1 game day later (about an hour of real time) |
-| Changing or withdrawing an [endorsement](gameplay/elections.md#endorsements) for the same office | at most once per game day (about an hour of real time) |
+| [Run-off](gameplay/elections.md#run-offs) after an elected-office first round | 1 game day later |
+| Changing or withdrawing an [endorsement](gameplay/elections.md#endorsements) for the same office | at most once per game day |
 | [Major Project](gameplay/major-projects.md#who-can-commit) cooldown | 12 game months from the party's last commitment |
 | [Major Project](gameplay/major-projects.md#who-can-commit) minimum party age | 12 game months (or hold power) |
 | [Major Project](gameplay/major-projects.md#which-election) commit window | opens 12 game months before the next election, closes 10 game days before it |
@@ -93,8 +93,21 @@ In **bicameral** countries a proposal must clear its threshold in all required c
 | Constitutional Crisis mood | 90 days (resets on a further veto) |
 | [Suffrage Crisis](gameplay/elections.md#suffrage-crisis) mood | 180 days (resets if the franchise is restricted again; stays active while too few electors are eligible) |
 | Economic Miracle / Crash mood | ~2 years |
+| [Treaty founder](gameplay/treaties.md#founder-and-dissolution) role passes on when nobody can act for the founder | 90 game days |
 | Hosting World Cup mood | 6 months (180 game days) |
 | Won the World Cup mood | 3 months (90 game days) |
+| [Police tool](gameplay/unrest.md#police-tools) cooldown, per country and per tool: arrest agitators / clear the streets / emergency curfew | 91 / 182 / 365 game days |
+| How long a police tool slows unrest: arrest agitators / clear the streets / emergency curfew | 48 / 96 / 144 game days |
+| [Unrest](gameplay/unrest.md#who-gets-the-blame) grace period for a new government | 3 game months, or half the shortest legislature term if less |
+| [Revolution clock](gameplay/revolution.md#the-clock), while unrest is 90 or more | 60 game days to fill; drains at half speed |
+| No new revolution clock after a revolution | 180 game days |
+| Revolution under an IMF programme | Not possible until the programme ends |
+| [Council rule](gameplay/revolution.md#the-council) before the snap election | 30 game days |
+| Revolution [arrests](gameplay/revolution.md#the-outcome) | 365 game days |
+| Event ban after a failed revolution | 180 game days |
+| Failed Uprising vote penalty (about 15% fewer votes) | 360 game days |
+| Neutral party's turnout cut (−2 points) | 730 game days, or until the next revolution |
+| [No "Destroyed Economy" brand](gameplay/revolution.md#after-the-revolution) after a successful revolution | 30 game days; up to 150 while the council's budget is in force |
 | [Global decision](gameplay/global-decisions.md) voting window | 24 game days, same for every country |
 
 ## Modifiers and suffrage

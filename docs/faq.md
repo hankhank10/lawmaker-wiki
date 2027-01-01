@@ -10,7 +10,7 @@ One active party per account, and one per country. To play in several countries 
 
 ### How much Political Power do I start with, and how do I get more?
 
-You start with **100 PP**, gain **1 PP per game day** (one real hour) up to a cap of **120 PP**, and gain faster by holding cabinet posts, seats or a majority. Spend before you hit the cap. See [Political Power](reference.md#political-power-pp).
+You start with **100 PP**, gain **1 PP per game day** up to a cap of **120 PP**, and gain faster by holding cabinet posts, seats or a majority. Spend before you hit the cap. See [Political Power](reference.md#political-power-pp).
 
 ### How often do I need to play?
 
@@ -48,6 +48,18 @@ It costs at least 60 PP, needs a **supermajority** in every required chamber, an
 
 Temporary boosts and penalties to how voters treat your party (an Energised Base, a scandal, winning or losing a court case). See [Party modifiers](gameplay/campaigning.md#party-modifiers).
 
+### Why is my party "Blamed for the Unrest"?
+
+You are in government while unrest is at Protests (50 or more). Fixing the taxes or spending they complain about is the way out; a crackdown only buys time. See [Unrest](gameplay/unrest.md).
+
+### Should I support a revolution?
+
+The success of the revolution remains uncertain until the day. Winning gets you 15% more votes in one election. Losing gets your best activists jailed and costs you votes for a game year. Staying neutral has a small price too, and not answering counts as neutral. Parties in government can't support. See [Taking sides](gameplay/revolution.md#taking-sides).
+
+### Why can't I propose or vote on anything?
+
+If a revolution has just succeeded, a council runs the country and normal politics is suspended for 30 game days. Use the time to campaign for the snap election that follows. See [The council](gameplay/revolution.md#the-council).
+
 ## Characters
 
 ### How does recruiting work, and what are free agents?
@@ -71,6 +83,10 @@ Yes, through a costly constitutional change that carries heavy penalties. See [S
 ### Can I get email notifications, or change the language?
 
 Yes: the Email Preferences page has a twice-daily **Briefing** and separate direct-message alerts, and the Settings menu switches between Light/Dark and English, Svenska and Français.
+
+### How do I find out what has changed in the game?
+
+The game's **What's New** page lists every release from the Lafayette Update (version 0.49.0) onwards and what changed in it, including balance changes that may affect your plans. You don't need to be logged in to read it. Big updates are also announced once, the next time you play.
 
 ### Can I connect an AI assistant to the game?
 

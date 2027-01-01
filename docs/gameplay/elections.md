@@ -24,6 +24,7 @@ Electors retire by **age**, not by chance. Once an elector reaches the country's
 
 A country's constitution can restrict who may vote, by gender, age, employment, income, education or housing. The rules and their costs are in [Suffrage](constitution.md#suffrage). What it means for elections:
 
+- Adults without a vote can add to [unrest](unrest.md#voting-bans) for as long as the ban lasts.
 - **Disenfranchised electors are left out of polls and counts**, but turnout still divides by the *whole* population, so a restricted franchise shows up as lost turnout.
 - If the rules leave **fewer than 25** analysed electors eligible, the electorate is too small to stand for the country. No election is held that round, every seat stays with its holder, and polls report "too few eligible voters" instead of a result.
 
@@ -49,6 +50,10 @@ Each vote's weight fades steadily with age. Last week's vote counts almost in fu
 
 A country can carry **national moods**: trends that nudge how voters weigh issues, by shifting positions, changing how *important* an issue feels, or both. When a mood lines up with your platform it is a tailwind, so propose into it. When it is against you, focus elsewhere and wait, since temporary moods pass.
 
+Two moods come from [unrest](unrest.md) and tilt no issues: **Restless** and **Protests**, which warn that anger is building and, at Protests, costing the government. A contented country can show **Satisfied** instead, but never alongside either of them or during a Suffrage or Constitutional Crisis.
+
+Two more mark a [revolution](revolution.md). **Revolution Brewing** lasts while the [clock](revolution.md#the-clock) runs, and **Revolutionary Rule** while a [council](revolution.md#the-council) is in charge. They tilt no issues and have no effect of their own.
+
 Some moods are **permanent**, set when a country is created:
 
 | Mood | Tilt |
@@ -59,7 +64,7 @@ Some moods are **permanent**, set when a country is created:
 | Stewards of the Land | Environment over military |
 | Strength through Strength | Military and law-and-order |
 | Citizens of the World | Gender equality and immigration |
-| Patriarchal Society | Traditional gender roles; gender issues weigh more |
+| Patriarchal Society | Traditional gender roles; gender issues weigh more; barring women from voting causes much less [unrest](unrest.md#voting-bans) |
 | Deeply Polarised | No shift; every issue matters more |
 | The Great Disillusionment | No shift; every issue matters less, elections get noisier |
 | Nation Builders | Infrastructure and education spending |
@@ -67,15 +72,15 @@ Some moods are **permanent**, set when a country is created:
 | Secular Republic | Secular governance and liberty |
 | Bread and Circuses | Wages, welfare and prices weigh more; culture wars fade |
 
-Others are **event-triggered**: a **Constitutional Crisis** (a monarch vetoes a passed bill; see [Hereditary Monarchy](monarchy.md#constitutional-crisis)), a **Constitutional Convention** (relaxes the rules for constitutional change for a year; see [Constitutional conventions](constitution.md#constitutional-conventions)), a **Suffrage Crisis** (below), an **Economic Miracle / Crash** that bends the growth rate, or **Hosting World Cup / Won the World Cup**, which cheer up every elector and speed up tourism (all under [Economy](economy.md#national-moods-and-economic-growth)).
+Others are **event-triggered**: a **Constitutional Crisis** (a monarch vetoes a passed bill or uses an executive action, or republicans win a revolution; see [Hereditary Monarchy](monarchy.md#constitutional-crisis)), a **Constitutional Convention** (relaxes the rules for constitutional change for a year; see [Constitutional conventions](constitution.md#constitutional-conventions)), a **Suffrage Crisis** (below), an **Economic Miracle / Crash** that bends the growth rate, or **Hosting World Cup / Won the World Cup**, which cheer up every elector and speed up tourism (all under [Economy](economy.md#national-moods-and-economic-growth)).
 
 ### Suffrage Crisis
 
-A **Suffrage Crisis** starts automatically when a constitutional [Suffrage](constitution.md#suffrage) change strips the vote from at least **10%** of the electors who could vote before it. It lasts **180 days**, and restricting the franchise again while it is active resets the clock. It doesn't sway any elector; what it changes is the constitutional rulebook: a package made up only of Suffrage changes that are each unchanged or less restrictive can be opened during the normal cooldown and votes at **half** the usual threshold. It won't expire while the electorate is too small to hold an election, so a country locked out of voting by its own rules always keeps an easier way back.
+A **Suffrage Crisis** starts automatically when a constitutional [Suffrage](constitution.md#suffrage) change strips the vote from at least **10%** of the electors who could vote before it. It lasts **180 days**, and restricting the franchise again while it is active resets the clock. It doesn't sway any elector; what it changes is the constitutional rulebook: a package made up only of Suffrage changes that are each unchanged or less restrictive can be opened during the normal cooldown and votes at **half** the usual threshold. It won't expire while the electorate is too small to hold an election, so a country locked out of voting by its own rules always keeps an easier way back. While it is active the country also shows at least [Restless](unrest.md#the-stages).
 
 ## Elector satisfaction
 
-Each elector also has a **satisfaction** score: how happy they are with the *state of the country*, separate from their opinion of any party. It compares your finances with similar **peer countries**, mostly the tax rate on their income band (about 70%) and spending on the issues they care about (about 30%). High satisfaction favours incumbents; low satisfaction opens the door for opposition parties running on change. It doesn't change votes directly and only refreshes when a poll or election happens.
+Each elector also has a **satisfaction** score: how happy they are with the *state of the country*, separate from their opinion of any party. It compares your finances with similar **peer countries**, mostly the tax rate on their income band (about 70%) and spending on the issues they care about (about 30%). High satisfaction favours incumbents; low satisfaction opens the door for opposition parties running on change. It doesn't change votes directly and only refreshes when a poll or election happens. Widespread dissatisfaction also builds [unrest](unrest.md), which keeps itself up to date between polls.
 
 ## Turnout
 
@@ -103,6 +108,8 @@ The vote **concludes early** once the outcome is certain: when yes has secured m
 
 If the scheduled election is held while a call is still being voted on, the call is **withdrawn**: the voters have just spoken, so it can't force a second election on the new seats. The PP spent on it is not refunded.
 
+A successful [revolution](revolution.md#the-snap-election) also ends in a snap election for every chamber and office.
+
 ### Automatic early elections
 
 The game calls an early election with no vote and no PP cost, held 10 game days later, in two cases:
@@ -123,7 +130,7 @@ Each party can put up **one candidate per office**, chosen from its own activist
 - A character can stand for **one office at a time**, and can't stand for a second office while holding one.
 - The candidate must be a non-retired, non-expelled activist of your party who hasn't been [removed from that office by the Supreme Court](supreme-court.md). An [arrested](executive-actions.md#order-arrest) activist can be declared, but their candidacy is ignored at the count while they are under arrest.
 - You can change or withdraw your candidate at any time **except while the office's election is under way**: from the moment the first round opens until the final result is confirmed, including the gap before a [run-off](#run-offs). A candidacy stays on file after the election, so a sitting holder stands again by default.
-- The game reminds you when an office election is within about **7 real days** (168 game days) and your party has neither a candidate nor an [endorsement](#endorsements) on file. Sitting out is allowed, but then your supporters have no candidate of yours to vote for.
+- The game reminds you when an office election is within **168 game days** and your party has neither a candidate nor an [endorsement](#endorsements) on file. Sitting out is allowed, but then your supporters have no candidate of yours to vote for.
 
 **How it is won.** Every office election is decided on its own ballot, which lists the parties running a candidate plus the parties [endorsing](#endorsements) one of them. Each elector splits their vote across that ballot by their own opinions of those parties, exactly as they do when choosing a legislature. A party with no candidate and no endorsement isn't on the ballot, and its supporters don't lose their vote: they choose among whoever is on it. This applies to **every** office, including those decided by most votes.
 
@@ -132,7 +139,7 @@ Each party can put up **one candidate per office**, chosen from its own activist
 
 If nobody has a valid candidate, the office is left **vacant**. The winner takes office when the election is processed, and changing a party's candidate afterwards never changes who holds it.
 
-**Vacancies.** An office falls vacant at once, with no successor, when the holder is removed by an upheld impeachment (and barred from that office for good), is expelled, retires, or loses their party to disbandment, or otherwise stops qualifying. While it is vacant its powers are unavailable, it has no veto, it is nobody's head of government, and a cabinet it appoints can't be re-formed (the sitting cabinet stays). Only an election fills it, and once the office has held an election the game refills it automatically: with at least one valid candidate standing, an [automatic early election](#automatic-early-elections) follows 10 game days later. If you want the seat filled sooner, put a candidate up.
+**Vacancies.** An office falls vacant at once, with no successor, when the holder is removed by an upheld impeachment (and barred from that office for good), is expelled, retires, or loses their party to disbandment, or otherwise stops qualifying. A successful [revolution](revolution.md) also empties every office, and its [snap election](revolution.md#the-snap-election) fills them. While it is vacant its powers are unavailable, it has no veto, it is nobody's head of government, and a cabinet it appoints can't be re-formed (the sitting cabinet stays). Only an election fills it, and once the office has held an election the game refills it automatically: with at least one valid candidate standing, an [automatic early election](#automatic-early-elections) follows 10 game days later. If you want the seat filled sooner, put a candidate up.
 
 ### Endorsements
 
@@ -159,7 +166,7 @@ An office set to [two rounds](constitution.md#election-method) can go to a **run
 
 - **Over 50% wins outright.** A first-round candidate with more than half the vote is elected, with no run-off.
 - **A run-off only happens when there are more valid candidates than run-off places.** The constitution sets the places at **2 or 3**. With no more candidates than places, the first round is decided by most votes, because a run-off would repeat an identical ballot.
-- **Otherwise the top 2 or 3 face off 1 game day later** (about an hour of real time). Ties at the cut-off are settled at random.
+- **Otherwise the top 2 or 3 face off 1 game day later.** Ties at the cut-off are settled at random.
 - **The run-off is a genuine new vote.** Electors split their vote among the finalists afresh, by their own opinions, and first-round votes aren't carried over. Endorsements and fallbacks that name a finalist count. The most votes wins.
 - **The holder stays until the contest is decided.** A vacant office stays vacant until then. A first round that sends the office to a run-off changes nobody.
 - **A finalist who drops out is not replaced.** If their own party expels them, they retire, or it disbands, the last finalist standing is elected unopposed. If every finalist drops out, there is no winner.

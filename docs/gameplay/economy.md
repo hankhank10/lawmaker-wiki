@@ -32,7 +32,7 @@ Changing the pension age does not change the rate: the same share of working-age
 
 The rate moves toward its target by at most **half a point a month**, so a law change takes months to show its full effect.
 
-It matters because unemployed people produce no GDP and pay no tax, and under an "employed only" franchise they lose the vote (see [Suffrage](constitution.md#suffrage)). Lower unemployment grows the economy and the tax base; higher unemployment shrinks both.
+It matters because unemployed people produce no GDP and pay no tax, and under an "employed only" franchise they lose the vote (see [Suffrage](constitution.md#suffrage)). Lower unemployment grows the economy and the tax base; higher unemployment shrinks both. Unemployment well above the natural rate also adds to [unrest](unrest.md#how-unrest-moves).
 
 ## How budgets affect voters
 
@@ -133,9 +133,11 @@ Two sporting moods are good news rather than bad. Both lift every elector's [sat
 | Hosting World Cup | 5 percentage points a year faster (a 2% sector grows at 7%) | 6 months |
 | Won the World Cup | 3 percentage points a year faster | 3 months |
 
-Winning cheers people up more than hosting does, but the glow fades sooner. Satisfaction only refreshes at a poll or election, so either mood helps incumbents only if one falls inside the window. Staff attach them; neither can be chosen when proposing a country.
+Winning cheers people up more than hosting does, but the glow fades sooner. Satisfaction only refreshes at a poll or election, so either mood helps incumbents only if one falls inside the window. [Unrest](unrest.md) feels the lift without waiting for one. Staff attach them; neither can be chosen when proposing a country.
 
 A country built on booming sectors rides out a downturn far better than one built on stagnant ones. The downturn moods arrive as events outside player control, except that the [IMF](#imf-intervention) attaches a recession automatically.
+
+Serious [unrest](unrest.md#the-cost-to-the-economy) also slows growth, on top of any of these moods.
 
 ## Embargoes
 
@@ -188,11 +190,13 @@ A country that lets debt run away eventually loses control of its own books. The
 
 **The one upside: cheap debt.** Under the programme your debt costs a fixed **5%** a year, the lowest rate in the game, instead of up to 18%. Together with the austerity surplus, that is what climbs you out of the hole. Other countries can help through a [debt relief treaty](treaties.md#debt-relief), and the IMF matches what they send while your debt is above 100% of GDP.
 
-**Living under the programme.** You can still propose budgets, but they must run **no deficit** and keep **every tax band at 40% or more**. A proposal that breaks either rule is rejected. You can shift priorities and ease taxes slightly, but not undo the discipline.
+**Living under the programme.** You can still propose budgets, but they must run **no deficit** and keep **every tax band at 40% or more**. A proposal that breaks either rule is rejected. You can shift priorities and ease taxes slightly, but not undo the discipline. There is no exemption from [unrest](unrest.md#bringing-unrest-down) either, though there can be no [revolution](revolution.md#the-clock) until the programme ends.
 
 **The political cost: "Destroyed Economy".** Someone is blamed. The brand goes to **every party in government** at the time and **every party that voted yes on the budget in force when the IMF arrived**, even if it has long left government. Parties that voted against are spared. The brand cuts a party's vote share roughly **in half**, far harsher than any other penalty, and it lasts for the **whole programme plus 2 years after exit**. Balancing the books does not wash it off.
 
 Entering a programme also cancels every [Major Project](major-projects.md) in the country, pending or being built.
+
+After a successful revolution, the brand is [held off for a while](revolution.md#after-the-revolution).
 
 ### How the programme ends
 

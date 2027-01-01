@@ -50,6 +50,7 @@ Constitutional changes are made in **packages**. A package holds any number of c
 - Only **one package can be open per country** at a time.
 - After a package **passes**, Article II's **cooldown** must run before another can be opened. A convention suspends it.
 - You can withdraw at any time, but the PP isn't refunded once voting has opened.
+- A successful [revolution](revolution.md) closes an open package and refunds its PP. No package or convention can start while the [council](revolution.md#the-council) rules.
 
 !!! note "Two kinds of percentage"
     No-confidence thresholds count **those voting**. Amendment thresholds in Article II count **all seats**. The constitution always says which one it means ("75% of those voting", "67% of all seats").
@@ -107,6 +108,8 @@ Every constitution defines who may vote. By default it's **universal adult suffr
 | Housing | All · Homeowners only | 40 |
 
 Age limits are inclusive. "Employed only" never removes the vote from retirees, and who counts as retired follows the country's **Pension Age** law, so a pension-age change moves people across the line between retired and working-age. The unemployment rate itself does not change, but individuals near the margin can gain or lose the vote under an "employed only" franchise: raising the pension age can put some older people back into the pool of the unemployed, while lowering it retires some of the unemployed and restores their vote. That is an ordinary law change: it costs no extra PP and adds no autocracy points. See [Retirement](elections.md#retirement).
+
+In countries with a [modelled economy](economy.md), keeping adults shut out can also raise [unrest](unrest.md#voting-bans) for as long as the ban lasts.
 
 The new rules apply from the moment the package is ratified, and the next poll or election uses them. Sitting legislators are never unseated by a franchise change.
 

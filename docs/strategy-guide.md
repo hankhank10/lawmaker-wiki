@@ -37,6 +37,12 @@ As an election nears, shift gears. Roughly 30 days out, stop taking risks: vote 
 
 After the election, win or lose, study the result — which votes helped, which hurt, what the successful parties did — and adjust for next time.
 
+## Managing unrest
+
+In government, watch [unrest](gameplay/unrest.md) before it reaches Protests: heading it off is far cheaper than clearing it, and a half-measure that leaves you over the line buys little. Weigh that before joining a coalition in an angry country. In opposition, a government that can't or won't fix the cause is your campaign. If anger reaches the top, decide [which side to take](gameplay/revolution.md#taking-sides) before the clock runs out.
+
+After a successful revolution, prepare for the snap election while the council rules: put up candidates for elected offices, raise funds and agree a coalition in advance, because the first job of the next government is to replace the council's budget.
+
 ## A few advanced plays
 
 - **The Kingmaker.** A small party that holds the seats to tip a majority can negotiate with both blocs and extract concessions far beyond its size.

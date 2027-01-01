@@ -1,6 +1,6 @@
 # Executive Actions & the Autocracy Score
 
-The [constitution](constitution.md) decides *who holds which powers*. **Executive actions** are what those powers let you do to others: silence a rival party, have a politician arrested. They have **no cooldown and no hard cap**. The only checks are the **autocracy score**, which costs votes at every election, and, for a monarch, the security of the throne.
+The [constitution](constitution.md) decides *who holds which powers*. **Executive actions** are what those powers let you do to others: silence a rival party, have a politician arrested. Apart from the [police tools](unrest.md#police-tools), they have **no cooldown and no hard cap**. The main checks are the **autocracy score**, which costs votes at every election, and, for a monarch, the security of the throne.
 
 ## Who can act
 
@@ -14,7 +14,9 @@ Each action is gated by one constitutional power, and whoever currently holds th
 | **Multi-seat legislature** | Nobody. The chamber holds the power collectively. |
 | **Non-partisan bureaucrats** | Nobody. The power is deliberately disarmed. |
 
-Handing a power to bureaucrats through a [constitutional change](constitution.md) is how a country takes a dangerous action off the table.
+Handing a power to bureaucrats through a [constitutional change](constitution.md) is how a country takes a dangerous action off the table. The police tools are an exception to the monarchy row: nobody can use them while the Crown holds the police.
+
+All executive actions are suspended while a revolutionary [council](revolution.md#the-council) rules.
 
 ## The autocracy score
 
@@ -24,6 +26,8 @@ The score drives two things:
 
 - **A reputation badge** on the party: **Committed to Democracy** (0), then **Autocratic Leanings** (from 10), **Worryingly Autocratic** (from 25) and **Terrifyingly Autocratic** (from 50).
 - **An election penalty.** At every election, voters are less likely to choose an autocratic party. The penalty grows smoothly with the score (0.5% of your vote preference per point) up to a ceiling of **half** your vote preference.
+
+A governing party's score also makes [unrest](unrest.md#how-unrest-moves) climb faster and settle higher.
 
 !!! warning "You can't wash the stain by refounding"
     Records committed by your **disbanded** parties follow you, their current owner, and keep decaying on the same 2-year clock. A second, concurrently live party of yours is unaffected.
@@ -42,6 +46,7 @@ Harmful actions (**ban**, **arrest**) cost a party **40 PP**; their remedies (**
 | **Lift public events ban** | Regulate political parties | −10 (0 if you free your own party) | Ends a ban at once. |
 | **Order arrest** | Head of the Police | +25 | Target politician detained for **12 months**. |
 | **Issue pardon** | Grant pardons | −10 | Releases an arrested politician. |
+| **[Police tools](unrest.md#police-tools)** (three) | Head of the Police | +4 to +12 | Push down [unrest](unrest.md) at once, and slow its return for 48 to 144 game days. |
 
 **Ban party from public events.** The target's scheduled events inside the ban window are cancelled at once with **no refund** of money or activist energy, and they can't create, edit, move or copy events until it lapses. A party can't be banned again while already banned.
 
@@ -49,7 +54,7 @@ Harmful actions (**ban**, **arrest**) cost a party **40 PP**; their remedies (**
 
 ### Order arrest
 
-Any active party politician can be arrested, including colleagues in your own party, with two exceptions: you can't target **yourself**, and a **sitting elected office holder** can't be arrested at all (only voted out). Cabinet ministers are fair game, and so are candidates for an elected office, with one exception: while that office's election is under way, its candidates can't be arrested. During the first round that covers every candidate on the ballot. Once a run-off is set it covers only the **finalists**, until the result is in. See [Run-offs](elections.md#run-offs). An arrest made before the election opens still knocks the candidate out.
+Any active party politician can be arrested, including colleagues in your own party, with two exceptions: you can't target **yourself**, and a **sitting elected office holder** can't be arrested at all (only voted out, or jailed by a successful [revolution](revolution.md#the-outcome)). Cabinet ministers are fair game, and so are candidates for an elected office, with one exception: while that office's election is under way, its candidates can't be arrested. During the first round that covers every candidate on the ballot. Once a run-off is set it covers only the **finalists**, until the result is in. See [Run-offs](elections.md#run-offs). An arrest made before the election opens still knocks the candidate out.
 
 An arrested politician, for **12 months** or until pardoned:
 

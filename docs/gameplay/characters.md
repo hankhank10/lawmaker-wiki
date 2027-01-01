@@ -35,6 +35,7 @@ If you see either, give that person a rest and hand the next event to someone fr
 
 - **Front bills.** When you [propose a law](legislation.md), your front person's persuasion, authority and followers make it more convincing.
 - **Lead campaign events.** Their traits and energy decide whether an interview or speech lands.
+- **Lead the party.** You can name one activist as [party leader](parties.md#your-party-leader), a title that matters mainly if there is a revolution.
 - **Hold cabinet posts.** [Cabinet](cabinet.md) service builds authority, followers and profile.
 - **Become monarch.** In countries with a [monarchy](monarchy.md), an activist can be nominated for a vacant throne. If they win, they leave your party, take a regnal name and reign as the Crown.
 

@@ -13,7 +13,7 @@ You're competing against other real players. Elections aren't random — a popul
 The **Gameplay** section in the sidebar covers each system in depth — legislation, elections, characters, cabinets, monarchies, and more.
 
 !!! info "Game time runs slow"
-    **1 real-world hour = 1 game day.** You don't need to play constantly — check in once or twice a day to vote and make decisions. A typical election cycle plays out over a few real-world weeks.
+    **1 real-world hour = 1 game day.** You don't need to play constantly — check in once or twice a day to vote and make decisions. The rest of this guide gives every length of time in game days, months and years.
 
 !!! success "Join the community"
     Most coordination, questions, and strategy talk happens on our **[Discord server](https://discord.gg/gKAvGTFKzB)**. It's the best place to find your country's players and get help.

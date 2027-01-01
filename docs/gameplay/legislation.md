@@ -13,7 +13,7 @@ graph TD
 ```
 
 1. A party **proposes** a law (30 PP).
-2. All parties **vote** Yes, No or Abstain over a **60 game-day** window (about 2.5 real days).
+2. All parties **vote** Yes, No or Abstain over a **60 game-day** window.
 3. Votes are **weighted by seats**: a party with 100 seats casts 100 votes, and a party with 0 seats can't vote.
 4. When the window closes, if Yes outweighs No the law passes and takes effect immediately. Otherwise the status quo holds. Abstentions count neither way.
 
@@ -50,6 +50,7 @@ For each open proposal you cast **Yes**, **No** or **Abstain**, and you can **ch
 
 A handful of laws attack the mechanisms of accountability, such as press control, protest bans and mass surveillance. Voting **Yes** on one of these stains your party's [autocracy score](executive-actions.md#authoritarian-laws): the full points if you proposed it, half if you just voted for it. You are warned before you commit.
 
+- **Revolution:** if a [revolution](revolution.md) succeeds, every open proposal closes and its PP is refunded. No bills can be proposed until the [council](revolution.md#the-council) steps down.
 - **Withdrawing:** the proposing party can pull a proposal before the window closes, but the 30 PP is **not** refunded.
 - **Bicameral countries:** a proposal must reach a majority in **all** required chambers to pass.
 - **Royal veto:** in a [monarchy](monarchy.md#royal-assent-and-veto) the monarch can block a bill the legislature passed. The veto stays hidden during voting and is revealed only if it changes the outcome.

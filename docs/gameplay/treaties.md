@@ -9,9 +9,9 @@ Treaties are free to found, join and leave: there is **no Political Power cost a
 
 ## Who decides: the treaty power
 
-Founding, joining, leaving, inviting and answering invitations are all acts of whoever holds the constitutional power **Ratify Foreign Treaties**. Unlike most powers in the [constitution](constitution.md), it is **always held by a single office**: a cabinet position, an elected office such as a presidency, or the monarchy. It can never sit with a legislature or the bureaucrats, and a constitutional change that tries to put it there is refused.
+Founding, joining, leaving, inviting, answering invitations, removing members, [handing over the founder role](#founder-and-dissolution) and dissolving or editing a treaty are all acts of whoever holds the constitutional power **Ratify Foreign Treaties**. Unlike most powers in the [constitution](constitution.md), it is **always held by a single office**: a cabinet position, an elected office such as a presidency, or the monarchy. It can never sit with a legislature or the bureaucrats, and a constitutional change that tries to put it there is refused.
 
-Only the party holding that office makes treaty decisions for the country; other players in the country can watch but not act. A monarch holding the power acts freely: treaty acts cause no [constitutional crisis](monarchy.md) and add nothing to autocracy scores. If the office changes hands, so does the decision, including any invitation still waiting. If the office is vacant, nobody can act for the country until it has a holder again, though the country stays bound by its treaties and can still be invited.
+Only the party holding that office makes treaty decisions for the country; other players in the country can watch but not act. A monarch holding the power acts freely: treaty acts cause no [constitutional crisis](monarchy.md) and add nothing to autocracy scores. If the office changes hands, so does the decision, including any invitation still waiting. If the office is vacant, including when its party has disbanded or the holder's player has gone, nobody can act for the country until it has a new holder, though the country stays bound by its treaties and can still be invited. The same goes while a revolutionary [council](revolution.md#the-council) rules. A [founder](#founder-and-dissolution) that goes too long with nobody able to act loses that role.
 
 ## Open and closed treaties
 
@@ -20,17 +20,17 @@ Every treaty is either **open** or **closed**, chosen when it is founded and **f
 | Kind | How a country joins |
 | --- | --- |
 | **Open** | Any eligible country that meets every treaty article joins on its own, straight away. |
-| **Closed** | Only by **accepting an invitation** from the treaty's founder. |
+| **Closed** | Only by **accepting an invitation** from the treaty's founder. The founder, or a later one, can [remove it](#removing-a-member). |
 
 Draft countries and countries paused by the game's administrators cannot take part; private countries can.
 
 ## Founding a treaty
 
-A treaty has a name, an optional preamble stating its purpose, an open or closed setting, and **1 to 20 treaty articles**. Only the treaty power holder can found one, but anyone with a party in the country can help write it as a shared public draft, which the holder can take up and edit as their own.
+A treaty has a name, an optional description (its preamble) stating its purpose, an open or closed setting, and **1 to 20 treaty articles**. Only the treaty power holder can found one, but anyone with a party in the country can help write it as a shared public draft, which the holder can take up and edit as their own.
 
 The founding country has to meet **its own terms**: its current laws must satisfy every article and it must have no [open bill](#open-bills-block-joining) that would breach one. It then becomes the first member and the **founder**.
 
-Articles are written once and **can never be changed**. To change the terms, found a new treaty. (Laws have articles too, so this manual always says *treaty articles* for these.)
+Articles are written once and **can never be changed**. To change the terms, found a new treaty; only the [description](#changing-the-description) and logo can change. (Laws have articles too, so this manual always says *treaty articles* for these.)
 
 ### Treaty logo
 
@@ -104,9 +104,29 @@ The founder can invite any eligible non-member, on open or closed treaties, and 
 
 The treaty power holder can **leave any treaty at any time**, with no cost, cooldown or approval. Every locked law is free again immediately and any embargo stops costing you at once. Leaving is no way round the rules: to rejoin, you must meet the treaty's terms again.
 
+## Removing a member
+
+The founder of a **closed** treaty can remove any other member, including a former founder once the role has [passed on](#founder-and-dissolution). Removal is free and immediate, and needs nobody's consent. Open treaties have no removal, since a removed country could simply join again.
+
+The removed country is released exactly as if it had left: its locked laws are free, its embargoes under the treaty end, its debt relief contributions stop and it loses the treaty chat. No laws are changed back, and aid already paid stays paid. It can be invited again. Removal is a public act: it makes the news in the removed country.
+
+So accepting an invitation to a closed treaty means staying **for as long as the founder wants you**, whoever the founder is by then. That allows temporary guests, but don't plan on a membership you can't keep.
+
+## Changing the description
+
+The founder of an open or closed treaty can change its description at no cost, but the new text goes live only once a **moderator approves it**. As with [party details](parties.md#changing-your-name-slogan-or-description), fixing typos is fine, while a substantive rewrite should read like a real announcement made in character. The name, treaty articles and open or closed setting never change.
+
+A treaty can have **one request waiting** at a time: sending another replaces it. A waiting request is dropped if the founder role passes to another country or the treaty ends.
+
 ## Founder and dissolution
 
-The **founder** is the member that sends invitations and alone can dissolve the treaty. If it leaves or is removed, the **longest-standing member** takes over.
+The **founder** is the member that runs the treaty. It alone can send invitations, [remove members](#removing-a-member) from a closed treaty, change the [description](#changing-the-description) and logo, hand over the role and dissolve the treaty. The founder cannot be removed while it holds the role.
+
+**Handing it over.** In an open or closed treaty, the founder can make another member the founder, free and immediately. That member needs someone able to act: a treaty power held by a player's party or monarch, and no council in charge. It doesn't have to agree. The old founder stays an ordinary member, so the new founder can remove it from a closed treaty. Pending invitations stay open, and the new founder can withdraw them. Handing the role on at agreed times is how you run a **rotating presidency**, but nothing in the game makes a founder pass it on.
+
+**If the founder country goes.** If it leaves, is removed automatically (see [Breach](#breach)) or is deleted from the game, the role passes at once to the **longest-standing member that can act**. If none can, it goes to the longest-standing member.
+
+**If only the party or player goes.** If the founder's party disbands or its player leaves the game but the country remains, that country stays founder and the office's next holder takes over. But if nobody has been able to act for it for **90 game days**, whether through a vacancy, a council or anything else, the role passes to the longest-standing other member that can act. The old founder stays a member. If no other member can act, the role stays put until someone can.
 
 A treaty ends when **the founder dissolves it** (every member leaves at once, every lock and embargo ends and pending invitations are withdrawn) or when **the last member leaves**. A debt relief treaty also ends if its recipient is removed from the game. Dissolved treaties stay on record, and the name becomes free for a new one.
 
@@ -114,13 +134,16 @@ A treaty ends when **the founder dissolves it** (every member leaves at once, ev
 
 Every treaty has its own [group chat](communication.md#group-chats) for **the treaty power holder of each member country**, the party that decides that country's treaty business, so members can negotiate amendments, invitations and breaches without leaving the game. In a [debt relief](#debt-relief) treaty the recipient's holder has a seat too, to ask for more and argue with members who think of leaving, but it cannot change the treaty, invite or remove anyone. Other parties in a member country are not in it and are never notified by it. If you want a say in what your country does in a treaty, talk to your holder or bargain for the power itself. A monarch who holds the power reads the chat as the Crown.
 
-The seat follows the office. When the power changes hands, the new holder gets the chat and the old one loses it, and a country whose treaty office is vacant has nobody in the chat until it is filled. A new holder, like a newly joined country, can't read earlier messages. When a country leaves, or the treaty is dissolved, it loses access, and messages sent in a dissolved treaty's chat can no longer be opened.
+The seat follows the office. When the power changes hands, the new holder gets the chat and the old one loses it, and a country whose treaty office is vacant has nobody in the chat until it is filled. A new holder, like a newly joined country, can't read earlier messages. When a country leaves or is removed, or the treaty is dissolved, it loses access, and messages sent in a dissolved treaty's chat can no longer be opened.
 
 ## Breach
 
 Members must always comply, and the machinery guarantees it: an ordinary bill cannot move a locked law. The one route around that is a [Supreme Court](supreme-court.md) ruling. If the court orders a law changed to an option a treaty forbids, the country is **removed from that treaty immediately**, with no grace period. It can rejoin as soon as its laws comply again. The other automatic removal is from a [debt relief](#debt-relief) treaty, when a member enters an IMF programme.
 
 ## Tips
+
+!!! tip "Mind who holds a closed treaty"
+    The founder can remove you without warning, and can hand the role to any member able to act. Judge every possible founder before you build your plans around a membership. If you hand the role on, remember that the new founder can remove you.
 
 !!! tip "Read the whole checklist before you commit"
     A treaty binds your law-making for as long as you're a member. Look at every locked law and ask whether your party (and your rivals) will want to move it. Leaving is free, but only whoever holds the treaty power can do it, and that may not be your party.

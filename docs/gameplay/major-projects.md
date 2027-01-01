@@ -13,6 +13,7 @@ Your party can commit if **all** of these hold:
 - The country has a running economy and is **not under an [IMF programme](economy.md#imf-intervention)**.
 - You have **no commitment still pending**. Projects already being built don't count, so a party can have several delivering at once.
 - The **cooldown** since your party's last commitment has passed, whatever happened to that commitment.
+- No revolutionary [council](revolution.md#the-council) is ruling the country.
 - The commit window is open (see below) and you can pay the [PP cost](../reference.md#action-costs).
 
 The PP is **never refunded**, whether the commitment lapses, the sponsor disbands or the IMF cancels it. There is no withdrawing or editing a commitment once made. The [cost](../reference.md#action-costs), cooldown, minimum age and window lengths are all in the [Quick Reference](../reference.md#key-timers).

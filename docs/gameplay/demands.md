@@ -22,6 +22,8 @@ While a country is under an IMF programme, only the end-IMF demand can appear, b
 2. **In delivery.** Every pledger is now on the hook until the *judgment election*, which is the first election held **at least two months after** the accountability election. An election inside that window (say, a snap election) is skipped for judgment. That is a deferral, not a pardon, but it guarantees you time to pass a delivering budget.
 3. **Judged.** At the judgment election each pledger faces the reckoning below. If the demand is delivered at any point before then, it is marked fulfilled and nobody is judged.
 
+A successful [revolution](revolution.md#the-outcome) wipes the slate: every demand still running is dropped, and nobody is judged on it.
+
 "The next election" means the next one that actually happens, so a [snap election](elections.md#early-elections) pulls the whole timeline forward.
 
 ## Pledging
@@ -42,7 +44,7 @@ The brand is applied **before the judgment election simulates**, so it hurts you
 
 ### The government answers too
 
-Not pledging is not an escape if you are in the cabinet. When a demand is judged unmet, **every cabinet party that did not pledge** gets **Ignored the Voters**: a **×0.93** multiplier for **12 months**. It is smaller than Broken Promises, so pledging is still the bigger bet, but a government can no longer stay clean by staying silent. Opposition parties are untouched. A party that pledged and is in the cabinet gets Broken Promises instead, never both for the same demand.
+Not pledging is not an escape if you are in the cabinet. When a demand is judged unmet, **every cabinet party that did not pledge** gets **Ignored the Voters**: a **×0.93** multiplier for **12 months**. It is smaller than Broken Promises, so pledging is still the bigger bet, but a government can no longer stay clean by staying silent. Opposition parties are untouched. A party that pledged and is in the cabinet gets Broken Promises instead, never both for the same demand. Any [cost of unrest](unrest.md#who-gets-the-blame) over the same grievance is charged separately.
 
 Pressure also builds before the election. While any in-delivery demand is still undelivered, every cabinet party carries **Restless Voters**, a mild **×0.98** that lapses shortly after the demand is delivered or judged. It does not stack.
 

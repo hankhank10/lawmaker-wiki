@@ -73,6 +73,8 @@ For a slogan or description that breaks the rules, the card may remove it. You m
 
 A moderator may also correct your party's name, slogan or description if it breaks the rules. You'll see the same kind of notice, with what changed and their reason. That is not a yellow card and does not count towards the three-card limit.
 
+Yellow cards and these notices stay on file even if you delete your account, with your username and email address, so that moderators can recognise a player who comes back.
+
 ### Commendations
 
 Moderators also notice good roleplay. If one thanks you with a **commendation**, you'll see their message the next time you load a page. It has no consequences and nothing to agree to; it's just a thank you.

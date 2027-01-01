@@ -23,6 +23,8 @@ This is what makes Lawmaker different from most political games: elections aren'
 
 When an election comes, each elector looks at how every party actually voted (even if proposals didn't become law), compares it to their own values, and supports the party that fits best. **Recent votes matter more than old ones**, so your record is always live. Vote consistently with your platform and you build a base; flip-flop and voters lose track of what you stand for.
 
+Voters who stay unhappy about taxes and spending also build [unrest](gameplay/unrest.md), which costs the governing parties votes. Ignore it for too long and the country can end up in a [revolution](gameplay/revolution.md).
+
 Lawmaker uses **proportional representation** — your share of the vote is roughly your share of the seats. No single party usually wins a majority, so **coalition-building is essential**.
 
 Learn more: [Elections & Voters](gameplay/elections.md).

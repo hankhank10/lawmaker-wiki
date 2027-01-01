@@ -42,6 +42,8 @@ The full, authoritative catalogue — with each law's current setting, its avail
 
 A handful of these options — the ones that attack the mechanisms of accountability, like press control, protest bans and mass surveillance — also carry **autocracy points** for any party that votes them into law. See [Authoritarian laws](gameplay/executive-actions.md#authoritarian-laws) for the full list and how the points are paid.
 
+Right to Protest, Police Powers and Youth Curfew Policy also set a country's [Police Control](gameplay/unrest.md#police-control).
+
 ## Next steps
 
 - [Party Management](gameplay/parties.md) — turn these issues into your platform.

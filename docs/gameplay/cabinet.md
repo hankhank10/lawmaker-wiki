@@ -3,7 +3,7 @@
 The **cabinet** is a country's executive government: the Prime Minister (or equivalent) and ministers for finance, defence, health and so on. Parties form a government by nominating [activists](characters.md) to these posts. The exact roles vary by country.
 
 !!! info "Cabinet posts are mostly symbolic"
-    Legislative power comes from **seats and votes**, not cabinet posts. Office gives your party prestige, boosts the appointed activist's authority, followers and profile, and raises your [PP generation](../reference.md#political-power-pp). It doesn't grant direct power over laws, with one exception: a [constitution](constitution.md) can assign specific powers (such as [executive actions](executive-actions.md)) to a named cabinet position. It also counts as "being in power" for [voter demands](demands.md#the-power-test-in-detail).
+    Legislative power comes from **seats and votes**, not cabinet posts. Office gives your party prestige, boosts the appointed activist's authority, followers and profile, and raises your [PP generation](../reference.md#political-power-pp). It doesn't grant direct power over laws, with one exception: a [constitution](constitution.md) can assign specific powers (such as [executive actions](executive-actions.md)) to a named cabinet position. It also counts as "being in power" for [voter demands](demands.md#the-power-test-in-detail). Joining a government also means sharing the [blame for unrest](unrest.md#who-gets-the-blame), and giving up the option to [support a revolution](revolution.md#taking-sides).
 
 A party is **in government** if it has a minister in the cabinet **or** holds an [elected office](elections.md#elected-offices) such as a presidency. Every other party is in opposition, which decides its badge, its place on the country page and which chat it joins.
 
@@ -29,6 +29,8 @@ A passing cabinet **replaces the whole sitting government** and gives each appoi
 If the constitution has an [elected office](elections.md#elected-offices) (such as a presidency) appoint the cabinet, only the party holding that office can propose one, and it passes once that party and every nominee's party vote Yes. No cabinet can be formed while the office is vacant, and a pending formation is withdrawn after any election for that office.
 
 A sitting cabinet stays in office until a new formation replaces it or posts fall vacant. An election doesn't dissolve it, but it does cancel any formation vote still pending for the legislature, so a party that wants a new government needs to propose again once the result is in.
+
+A successful [revolution](revolution.md#the-outcome) ends the cabinet at once and jails every minister. No new one can be formed until the [council](revolution.md#the-council) has stepped down.
 
 ## Coalitions
 

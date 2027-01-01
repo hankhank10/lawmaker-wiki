@@ -54,7 +54,7 @@ You start with **100 PP** and earn more over time. PP is the currency for major 
 - **Talk to other parties.** Line up votes before you propose a law you want to pass.
 - **Spend PP with a plan.** Propose to pass a law when you have the votes, or to stake out a position when you don't, and keep a reserve.
 - **Raise funds** with a fundraising [campaign event](gameplay/campaigning.md), then spend them on rallies and interviews as an election nears, and on a [poll](gameplay/elections.md#polling) to see where you stand.
-- **Watch for** elections, [voter demands](gameplay/demands.md) and [global decisions](gameplay/global-decisions.md), which have deadlines.
+- **Watch for** elections, [voter demands](gameplay/demands.md) and [global decisions](gameplay/global-decisions.md), which have deadlines. If you are in government, keep an eye on [unrest](gameplay/unrest.md) too.
 
 ## What's next
 

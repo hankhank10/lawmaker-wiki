@@ -74,6 +74,10 @@ Events, random incidents and other systems leave temporary **modifiers** on your
 | **People's Pledge** / **Broken Promises** | [Voter demands](demands.md) | Voters 5% more / 15% less likely | Until the next election / 2 years |
 | **Ignored the Voters** | [Voter demands](demands.md#the-government-answers-too) | Voters 7% less likely (compounds per demand) | 1 year |
 | **Restless Voters** | [Voter demands](demands.md#the-government-answers-too) | Voters 2% less likely | While a demand is undelivered |
+| **Blamed for the Unrest** | [Unrest](unrest.md#who-gets-the-blame) of 50 or more while in government | Up to 15% less likely, plus lower turnout; shared between governing parties | While it lasts; no cost during a new government's grace period |
+| **Revolutionary Mandate** | [Supporting](revolution.md#the-snap-election) a successful revolution | 15% more likely to be chosen | The snap election |
+| **Failed Uprising** | [Supporting](revolution.md#the-outcome) a failed revolution | About 15% less likely to be chosen | 360 game days |
+| **Sat Out the Revolution** | [Staying neutral](revolution.md#the-snap-election) | Turnout −2 points | 730 game days, or until the next revolution |
 
 A well-timed Energised Base can offset a lingering scandal, and a Career-Defining speech is a permanent edge.
 

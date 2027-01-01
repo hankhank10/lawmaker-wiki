@@ -32,6 +32,22 @@ You can rewrite your **name**, **slogan** and **description** for no PP, but the
 
 A rename is **public**: once approved, a journalist reports it, naming both your old and new name. You can have one change pending at a time, and can withdraw it before it's approved.
 
+## Your party leader
+
+You can name one of your activists as party leader, and change or remove them whenever you like, for no PP. An activist in office or in jail can lead. The Crown and enthroned or disbanded parties have no leader.
+
+The title is decorative: no votes, powers or bonuses. Its one real consequence is a risk. In a [revolution](revolution.md#taking-sides), **your leader is jailed if your side loses**, on top of the activists who would be arrested anyway. If an uprising you backed fails, a leader who is already one of your three most followed costs you nothing extra, while an unknown adds a fourth arrest. If you oppose one or are in government, name someone you can spare, or a minister who would go anyway.
+
+While a [revolution clock](revolution.md#the-clock) is running you can't change or remove a leader you already have, though a party without one can still name one. You can still [expel](characters.md#expelling-and-free-agents) the leader at the usual price, if they are out of office.
+
+The leadership lapses if the leader leaves your party (expelled, enthroned, or released when you disband). It stays vacant until you choose again, even if you recruit them back.
+
+### Leader of the Opposition
+
+The leader of the largest party outside government (no ministers and no elected office), counted by seats in the chamber that selects the cabinet, is the **Leader of the Opposition**. Where no chamber does, the biggest chamber counts. The party needs at least one seat there. A tie goes to the party with more seats across all chambers, then to the one founded first.
+
+The title follows seats and cabinets automatically, and a jailed leader keeps it. If that party has no leader, the title stays vacant rather than passing to the next party. Nobody holds it when there is no government at all, or while a [revolutionary council](revolution.md#the-council) rules.
+
 ## One party per country
 
 Each account controls **one active party**. To play in multiple countries you need a separate account (with a different email) per country. Running more than one party in the same country, across any number of accounts, isn't permitted — see the [rules](../rules.md).
@@ -45,6 +61,8 @@ In countries with a [hereditary monarchy](monarchy.md), your party can nominate 
 You can **voluntarily disband** at any time, releasing your activists, cabinet posts and seats. A [Supreme Court](supreme-court.md) case you filed and are still waiting on is withdrawn, with no refund. Disbanding also ends any [Major Project](major-projects.md) the party is sponsoring. A disbanded party can be **revived** by its owner, though what was lost doesn't automatically come back.
 
 Disbanding by choice starts a **30 game day cooldown** on founding a *new* party in the same country, which stops you walking away from a bad position and re-founding with a clean slate. It doesn't apply in other countries, after an auto-disband for inactivity, or to reviving your old party.
+
+**Deleting your account** goes further, and can't be undone. Every party you have founded is deleted, including ones you disbanded earlier, along with its proposals, votes, election results and messages. Laws and constitutional changes that already passed stay in force, and any [yellow cards](../rules.md#yellow-cards) stay on file. If you only want to leave a country, disband instead: that keeps the party's record.
 
 To keep countries alive, inactive parties are disbanded: you get a **warning email after 3 days** and are **auto-disbanded after 5 days**, but only when the country is **70%+ full**. Any real action (a vote, a message) resets the timer; logging in or browsing doesn't. Reigning monarchs have their own checks (see [Hereditary Monarchy](monarchy.md)).
 
